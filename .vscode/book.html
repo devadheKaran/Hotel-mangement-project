@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book - Hotel Shivneri Palace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Shivneri Palace</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rooms.html">Rooms</a></li>
+            <li><a href="book.html" class="active">Book Now</a></li>
+            <li><a href="admin.html">Admin</a></li>
+        </ul>
+    </nav>
+
+    <section class="form-container">
+        <h2>Reserve Your Stay</h2>
+        <form id="reservation-form">
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" id="guestName" required>
+            </div>
+            <div class="input-group">
+                <label>Phone Number</label>
+                <input type="tel" id="guestPhone" required>
+            </div>
+            <div class="input-group">
+                <label>Select Room</label>
+                <select id="roomType" required>
+                    <option value="Peshwai Suite">Peshwai Suite (₹12,000)</option>
+                    <option value="Sahyadri View">Sahyadri View Room (₹8,500)</option>
+                    <option value="Maratha Classic">Maratha Classic (₹5,000)</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <label>Check-in Date</label>
+                <input type="date" id="checkIn" required>
+            </div>
+            <button type="submit" class="btn btn-full">Confirm Booking</button>
+        </form>
+        <div id="booking-msg"></div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
